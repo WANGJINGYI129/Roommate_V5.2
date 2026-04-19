@@ -1,0 +1,97 @@
+	/* --- 1. 全局变量 (简化版 Material You) --- */
+	:root {
+	    /* 紫色系主题色 (Prompt 中的 Primary) */
+	    --md-primary: #6750A4;
+	    --md-primary-variant: #665ba0;
+	    /* 紫色系容器色 (Prompt 中的 Surface Container) */
+	    --md-surface-container: #F3EDF7;
+	    --md-surface-container-low: #E7E0EC;
+	    /* 紫色系背景色 (Prompt 中的 Background) */
+	    --md-background: #FFFBFE;
+	    /* 文字颜色 */
+	    --md-on-surface: #1C1B1F;
+	    --md-on-surface-variant: #49454F;
+	    --md-on-primary: #FFFFFF;
+	    /* 辅助色 */
+	    --md-outline: #79747E;
+	    /* 圆角 */
+	    --md-radius-pill: 9999px;
+	    --md-radius-large: 24px;
+	    --md-radius-xxl: 48px;
+		--md-radius-md: 16px;
+	}
+	/* --- 2. 基础重置 --- */
+	body {
+	    background-color: var(--md-background);
+	    color: var(--md-on-surface);
+	    font-family: 'Roboto', 'Microsoft YaHei', sans-serif;
+	    /* 去掉之前的蓝色渐变背景 */
+	}
+	/* --- 3. 通用容器卡片 (模仿 Material You) --- */
+	.container, .card {
+	    background-color: var(--md-surface-container);
+	    border-radius: var(--md-radius-large);
+	    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* 柔和阴影，不要太重 */
+	    padding: 30px;
+	    margin-bottom: 30px;
+	    transition: all 0.3s ease;
+	}
+	/* 鼠标悬停微动 */
+	.container:hover, .card:hover {
+	    transform: translateY(-2px);
+	    box-shadow: 0 8px 30px rgba(103, 80, 164, 0.15);
+	}
+	/* --- 4. 按钮样式 (全圆角 Pill Shape) --- */
+	.btn {
+	    padding: 12px 30px;
+	    border: none;
+	    border-radius: var(--md-radius-pill); /* 全圆角 */
+	    cursor: pointer;
+	    font-weight: 500;
+	    transition: transform 0.2s, box-shadow 0.2s;
+	    text-decoration: none;
+	    display: inline-block;
+	}
+	/* 主要按钮 */
+	.btn-primary {
+	    background-color: var(--md-primary);
+	    color: var(--md-on-primary);
+	    box-shadow: 0 2px 8px rgba(103, 80, 164, 0.3);
+	}
+	.btn-primary:hover {
+	    background-color: #553b8c; /* 稍微深一点的紫色 */
+	    transform: translateY(-2px);
+	}
+	/* 次要按钮 (轮廓) */
+	.btn-outline {
+	    background-color: transparent;
+	    border: 2px solid var(--md-primary);
+	    color: var(--md-primary);
+	}
+	/* 禁用状态 */
+	.btn:disabled {
+	    opacity: 0.5;
+	    cursor: not-allowed;
+	    transform: none;
+	}
+	/* 统一所有输入框、下拉框、文本域的圆角和样式（解决你说的直角问题） */
+    input,
+    select,
+    textarea {
+        border-radius: var(--md-radius-md); /* 16px 圆角，和你主题完全统一 */
+        border: 1px solid var(--md-outline);
+        background-color: #fff;
+        padding: 12px 14px;
+        font-size: 15px;
+        color: var(--md-on-surface);
+        outline: none;
+        transition: border 0.2s ease;
+    }
+
+    /* 聚焦时高亮边框（更美观） */
+    input:focus,
+	select:focus,
+	textarea:focus {
+        border-color: var(--md-primary);
+    	box-shadow: 0 0 0 2px rgba(103, 80, 164, 0.2);
+	}

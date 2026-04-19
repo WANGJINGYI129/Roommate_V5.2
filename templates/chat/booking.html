@@ -23,24 +23,24 @@
         .form-group { flex: 1; }
         label { display: block; font-weight: bold; margin-bottom: 8px; color: #555; }
         select { width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 5px; font-size: 16px; }
-        select:focus { border-color: #4CAF50; outline: none; }
+        select:focus { border-color: #6750A4; outline: none; }
         .btn { padding: 12px 30px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; font-weight: bold; }
-        .btn-primary { background: #4CAF50; color: white; }
-        .btn-primary:hover { background: #45a049; }
+        .btn-primary { background: #6750A4; color: white; }
+        .btn-primary:hover { background: #6750A4; }
         .btn-danger { background: #f44336; color: white; }
         .btn-danger:hover { background: #da190b; }
         
         /* 预约列表样式 */
         .booking-list { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
         .booking-item { padding: 20px; margin: 10px 0; border: 2px solid #e0e0e0; border-radius: 5px; display: flex; justify-content: space-between; align-items: center; }
-        .booking-item:hover { border-color: #4CAF50; }
+        .booking-item:hover { border-color: #6750A4; }
         .booking-info { flex: 1; }
-        .booking-info h3 { color: #4CAF50; margin-bottom: 8px; }
+        .booking-info h3 { color: #6750A4; margin-bottom: 8px; }
         .booking-info p { color: #666; margin: 5px 0; }
         .empty { text-align: center; color: #999; padding: 40px; }
         
         /* 时间标记 */
-        .time-hint { font-size: 12px; color: #999; margin-top: 5px; }
+        .time-hint { font-size: 12px; color: #999; margin-top: 12px; margin-bottom: 12px;}
         .booked-hint { color: #f44336; font-weight: bold; }
 
 
@@ -65,19 +65,19 @@
 }
 
 .calendar-day:hover {
-    background: #c8e6c9; /* 浅绿色 */
-    border-color: #4CAF50;transform: translateY(-3px);
+    background: #f3edf8; /* 浅色 */
+    border-color: #6750A4;transform: translateY(-3px);
     box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 
 .calendar-day.selected {
-    background: #4CAF50; /* 深绿色 */
-    border-color: #4CAF50;
+    background: #6750A4; /* 深绿色 */
+    border-color: #6750A4;
     color: white;
 }
 
 .calendar-day.selected:hover {
-    background: #45a049;
+    background: #6750A4;
 }
 
 .day-number {
@@ -217,7 +217,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             <a href="/chat/cancel_booking/{{ booking.id }}?source=booking"
                                class="btn btn-danger"
                                onclick="return confirm('确定要取消这个预约吗？')">
-                                ❌ 取消预约
+                                取消预约
                             </a>
                         {% else %}
                             <span style="color: #999;">已过期</span>

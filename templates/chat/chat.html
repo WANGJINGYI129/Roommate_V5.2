@@ -40,8 +40,8 @@
 
         .sidebar-header {
             padding: 20px 15px;  /* 上下20px，左右15px */
-            background: #ff6b35;
-            color: white;
+            background: #e8ddf9;
+            color: #3f2556;
             text-align: center;  /* 标题居中 */
 }
 
@@ -67,14 +67,14 @@
 
         .contact-item.active {
             background: #fff3e0;
-            border-left: 3px solid #ff6b35;
+            border-left: 3px solid var(--md-primary);
         }
 
         .contact-avatar {
             width: 48px;
             height: 48px;
             border-radius: 50%;
-            background: #ff6b35;
+            background: var(--md-primary);
             color: white;
             display: flex;
             align-items: center;
@@ -170,12 +170,12 @@
         }
 
         .house-info-item i {
-            color: #ff6b35;}
+            color: var(--md-primary);}
 
         /* 右侧：预约按钮 */
         .booking-btn {
             padding: 10px 20px;
-            background: #ff6b35;
+            background: var(--md-primary);
             color: white;
             border: none;
             border-radius: 6px;
@@ -187,9 +187,9 @@
         }
 
         .booking-btn:hover {
-            background: #ff5722;  /* 悬停时颜色变深 */
+            background: var(--md-primary);  /* 悬停时颜色变深 */
             transform: translateY(-2px);/* 悬停时轻微上浮 */
-            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.4);  /* 添加阴影 */
+            box-shadow: 0 4px 12px rgba(63, 37, 86, 0.4);  /* 添加阴影 */
         }
 
         .booking-btn:active {
@@ -278,7 +278,7 @@
         }
 
         .message.sent .message-bubble {
-            background: #ff6b35;
+            background: var(--md-primary);
             color: white;
             border-bottom-right-radius: 4px;
         }
@@ -297,11 +297,11 @@
         }
 
         .message.received .message-avatar {
-            background: #ff6b35;
+            background: var(--md-primary);
         }
 
         .message.sent .message-avatar {
-            background: #4CAF50;
+            background: var(--md-surface-container-low);
         }
 
         .message-time {
@@ -332,12 +332,12 @@
         }
 
         #messageInput:focus {
-            border-color: #ff6b35;
+            border-color: #6750A4;
         }
 
         #sendBtn {
             padding: 12px 30px;
-            background: #ff6b35;
+            background: #6750A4;
             color: white;
             border: none;
             border-radius: 20px;
@@ -348,7 +348,7 @@
         }
 
         #sendBtn:hover {
-            background: #ff5722;
+            background: #6750A4;
         }
 
         #sendBtn:active {

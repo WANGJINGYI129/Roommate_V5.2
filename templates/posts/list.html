@@ -4,6 +4,7 @@
 
 {% block content %}
 <style>
+    /* AI 助手区域 */
     .ai-assistant-header {
         display: flex;
         justify-content: space-between;
@@ -12,13 +13,16 @@
     }
     .ai-assistant-form {
         display: flex;
-        gap: 8px;
+        gap: 12px;
         align-items: center;
         margin-top: 12px;
     }
     .ai-assistant-form input {
         margin-top: 0;
         flex: 1;
+        border-radius: var(--md-radius-large);
+        padding: 14px 16px;
+        border: 1px solid var(--md-outline);
     }
     .ai-assistant-counter {
         margin-top: 6px;
@@ -35,7 +39,7 @@
     .ai-assistant-result-toggle {
         border: 0;
         background: transparent;
-        color: #0b63ce;
+        color: var(--md-primary);
         cursor: pointer;
         padding: 0;
     }
@@ -50,51 +54,92 @@
     .ai-assistant-error {
         color: #b00020;
     }
-    .filter-row {
-        grid-column: 1 / -1;
+
+    /* 筛选表单统一样式 + 对齐 */
+    #filter-form {
         display: flex;
-        flex-wrap: wrap;
-        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+    #filter-form label {
+        display: flex;
+        flex-direction: column;
         gap: 8px;
+        font-weight: 500;
+    }
+    #filter-form select,
+    #filter-form input[type="text"],
+    #filter-form input[type="number"] {
+        border-radius: var(--md-radius-large);
+        padding: 14px 16px;
+        border: 1px solid var(--md-outline);
+        font-size: 15px;
+    }
+
+    /* 月租筛选行：对齐、间距、圆角、排版 */
+    .filter-row {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 4px 0;
     }
     .rent-tag {
         cursor: pointer;
-        padding: 2px 8px;
+        padding: 10px 16px;
+        border-radius: var(--md-radius-pill);
+        border: 1px solid var(--md-outline);
+        background: #fff;
+        transition: all 0.2s;
     }
     .rent-tag.active {
-        font-weight: bold;
-        text-decoration: underline;
+        background: var(--md-primary);
+        color: #fff;
+        border-color: var(--md-primary);
+        font-weight: normal;
+        text-decoration: none;
+    }
+    .rent-tag:hover {
+        border-color: var(--md-primary);
     }
     .rent-input {
-        flex: 0 1 5em;
-        min-width: 3em;
+        width: 90px;
+        border-radius: var(--md-radius-pill) !important;
+        padding: 10px 12px;
+        text-align: center;
     }
+
+    /* 按钮组底部对齐 */
+    .btn-group {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+    }
+
+    /* 帖子作者区域 */
     .post-author {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-top: 15px;
-    padding-top: 12px;
-    border-top: 1px solid #e8e8e8;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 15px;
+        padding-top: 12px;
+        border-top: 1px solid #e8e8e8;
     }
-
     .author-avatar {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 2px solid #ff6b35;
-    flex-shrink: 0;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--md-primary);
+        flex-shrink: 0;
     }
-
     .author-name {
-    font-size: 14px;
-    color: #666;
-    font-weight: 500;
+        font-size: 14px;
+        color: #666;
+        font-weight: 500;
     }
-
     .card:hover .author-name {
-    color: #ff6b35;
+        color: var(--md-primary);
     }
 </style>
 
